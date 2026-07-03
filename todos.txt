@@ -1,6 +1,4 @@
 pick up
-come home
-get milk
-dance
-learn python
-jump rope
+be home by 10jump rope
+write essaylearn python
+do homework
